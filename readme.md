@@ -1,18 +1,35 @@
 <div align="center">
 
 <!-- Animated Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=180&section=header&text=Vineet%20Paun&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast&descSize=14&descAlignY=52"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=200&section=header&animation=fadeIn"/>
 
-<!-- Typing Animation - Fixed Size -->
+<!-- Greeting -->
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Wave" width="50"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=500&color=FF6B9D&center=true&vCenter=true&repeat=true&width=500&height=50&lines=Building+the+Future+with+AI+%26+Code;Turning+Ideas+into+Digital+Reality;Creating+Beautiful+User+Experiences;Open+Source+Contributor+%26+Learner)](https://git.io/typing-svg)
+# Hey there, I'm **Vineet Paun**
 
-<!-- Animated Badges -->
+### 🚀 Full Stack Developer | 🤖 AI Enthusiast | 💡 Problem Solver
+
+<!-- Typing Animation -->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=435&lines=Building+AI-Powered+Applications;Crafting+Beautiful+User+Experiences;Turning+Coffee+into+Code+%E2%98%95;Open+Source+Contributor)](https://git.io/typing-svg)
+
+<br/>
+
+<!-- Stats Badges -->
 <p>
-  <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/github/followers/VineetPaun?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B9D&color=A855F7" alt="Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=VineetPaun&style=for-the-badge&color=06D6A0&labelColor=FF6B9D" alt="Profile Views"/>
-  <a href="https://github.com/VineetPaun?tab=repositories"><img src="https://img.shields.io/badge/Repos-26+-06D6A0?style=for-the-badge&logo=github&logoColor=white&labelColor=A855F7" alt="Repos"/></a>
-  <img src="https://img.shields.io/badge/Pro-Developer-FFD60A?style=for-the-badge&logo=github&logoColor=black&labelColor=FF6B9D" alt="Pro"/>
+  <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/github/followers/VineetPaun?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=A855F7" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=VineetPaun&style=for-the-badge&color=06D6A0&labelColor=181717" alt="Profile Views"/>
+  <a href="https://github.com/VineetPaun?tab=repositories"><img src="https://img.shields.io/badge/Repos-26+-FF6B9D?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="Repos"/></a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Web-FFD60A?style=for-the-badge&logo=target&logoColor=black&labelColor=181717" alt="Focus"/>
+</p>
+
+<!-- Quick Links -->
+<p>
+  <a href="https://linkedin.com/in/VineetPaun"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://twitter.com/VineetPaun"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=x&logoColor=white" alt="Twitter"/></a>
+  <a href="mailto:vineet@example.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
 
 </div>

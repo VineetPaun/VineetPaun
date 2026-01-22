@@ -16,6 +16,11 @@
 
 <br/>
 
+<!-- Gopher Animation -->
+<p align="center">
+  <img width="200" height="200" src="https://media.tenor.com/hD56X-Q5AzMAAAAj/gopher-shaking.gif">
+</p>
+
 <!-- Stats Badges -->
 <p>
   <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/github/followers/VineetPaun?style=for-the-badge&logo=github&logoColor=white&labelColor=181717&color=A855F7" alt="Followers"/></a>
@@ -38,37 +43,22 @@
 
 <!-- Animated About Section -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Man Technologist" width="35" /> About Me
+<!-- About Me - Hustler Life Style -->
+<h3 align="center"> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> <i> Hustler Life Forever </i> 🥤 </h3>
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif" alt="Coding Animation"/>
+<img height="280" width="450" align="right" src="https://www.icegif.com/wp-content/uploads/2022/11/icegif-1195.gif" alt="Pikachu Lightning"/>
 
-```javascript
-const vineet = {
-  pronouns: "he" | "him",
-  location: "India 🇮🇳",
-  role: "Full Stack Developer",
-  company: "Open to Opportunities 🚀",
+🔥 <b> I am a Full Stack Developer and AI Enthusiast </b>
 
-  code: ["TypeScript", "JavaScript", "Python"],
+🚀 <b> I am building Intelligent Web Experiences </b>
 
-  technologies: {
-    frontEnd: {
-      js: ["React", "Next.js", "Redux"],
-      css: ["Tailwind", "Styled Components"],
-    },
-    backEnd: {
-      js: ["Node.js", "Express", "Bun"],
-      python: ["FastAPI", "Flask"],
-    },
-    databases: ["MongoDB", "PostgreSQL", "Redis"],
-    ai_ml: ["LangChain", "OpenAI API", "RAG"],
-    cloud: ["AWS", "Vercel", "Railway"],
-  },
+🧠 <b> I love learning System Design & Generative AI </b>
 
-  currentlyLearning: "System Design & AI",
-  funFact: "I debug with console.log 😎",
-};
-```
+🛠️ <b> Building scalable applications with Next.js & Node.js </b>
+
+💻 <b> Open Source Contributor & Tech Community Member </b>
+
+⚡ <b> Fun Fact: I automate everything I do twice </b>
 
 <br clear="both"/>
 

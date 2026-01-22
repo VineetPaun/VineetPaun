@@ -1,139 +1,186 @@
 <div align="center">
-  
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vineet%20Paun&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20|%20Building%20Intelligent%20Web%20Experiences&descSize=16&descAlignY=52"/>
 
-<!-- Typing Animation -->
+<!-- Animated Gradient Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=180&section=header&text=Vineet%20Paun&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast&descSize=14&descAlignY=52"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Open+Source+Enthusiast+%E2%9C%A8;Always+Learning+New+Technologies+%F0%9F%9A%80)](https://git.io/typing-svg)
+<!-- Typing Animation - Fixed Size -->
 
-<!-- Social Badges -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=500&color=FF6B9D&center=true&vCenter=true&repeat=true&width=500&height=50&lines=Building+the+Future+with+AI+%26+Code;Turning+Ideas+into+Digital+Reality;Creating+Beautiful+User+Experiences;Open+Source+Contributor+%26+Learner)](https://git.io/typing-svg)
+
+<!-- Animated Badges -->
 <p>
-  <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/github/followers/VineetPaun?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=6366F1" alt="GitHub Followers"/></a>
-  <img src="https://komarev.com/ghpvc/?username=VineetPaun&style=for-the-badge&color=6366F1&labelColor=0D1117" alt="Profile Views"/>
-  <a href="mailto:vineet@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
+  <a href="https://github.com/VineetPaun"><img src="https://img.shields.io/github/followers/VineetPaun?style=for-the-badge&logo=github&logoColor=white&labelColor=FF6B9D&color=A855F7" alt="Followers"/></a>
+  <img src="https://komarev.com/ghpvc/?username=VineetPaun&style=for-the-badge&color=06D6A0&labelColor=FF6B9D" alt="Profile Views"/>
+  <a href="https://github.com/VineetPaun?tab=repositories"><img src="https://img.shields.io/badge/Repos-26+-06D6A0?style=for-the-badge&logo=github&logoColor=white&labelColor=A855F7" alt="Repos"/></a>
+  <img src="https://img.shields.io/badge/Pro-Developer-FFD60A?style=for-the-badge&logo=github&logoColor=black&labelColor=FF6B9D" alt="Pro"/>
 </p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+<!-- Animated About Section -->
 
-```typescript
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Man Technologist" width="35" /> About Me
+
+<img align="right" width="380" src="https://raw.githubusercontent.com/Adam-pw/Adam-pw/main/animation_500_kxa883sd.gif" alt="Coding Animation"/>
+
+```javascript
 const vineet = {
   pronouns: "he" | "him",
-  role: "Full Stack Developer",
   location: "India 🇮🇳",
-  currentFocus: ["AI/ML Integration", "Web Development", "Open Source"],
-  funFact: "I turn coffee ☕ into code 💻",
+  role: "Full Stack Developer",
+  company: "Open to Opportunities 🚀",
+
+  code: ["TypeScript", "JavaScript", "Python"],
+
+  technologies: {
+    frontEnd: {
+      js: ["React", "Next.js", "Redux"],
+      css: ["Tailwind", "Styled Components"],
+    },
+    backEnd: {
+      js: ["Node.js", "Express", "Bun"],
+      python: ["FastAPI", "Flask"],
+    },
+    databases: ["MongoDB", "PostgreSQL", "Redis"],
+    ai_ml: ["LangChain", "OpenAI API", "RAG"],
+    cloud: ["AWS", "Vercel", "Railway"],
+  },
+
+  currentlyLearning: "System Design & AI",
+  funFact: "I debug with console.log 😎",
 };
 ```
-
-<img align="right" width="320" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding GIF"/>
-
-- 🔭 Currently building **AI-powered applications**
-- 🌱 Learning **LLMs, RAG Pipelines & System Design**
-- 💬 Ask me about **React, Next.js, TypeScript, Node.js**
-- ⚡ Fun fact: **I automate everything I do twice**
-- 🎯 Goal: **Contributing to impactful open source projects**
 
 <br clear="both"/>
 
 ---
 
-## 🛠️ Tech Stack
+<!-- Tech Stack with Vibrant Colors -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="35" /> Tech Arsenal
 
 <div align="center">
 
-### Languages
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="22" /> Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" alt="Languages"/>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/></a>
 </p>
 
-### Frontend
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="Desktop" width="22" /> Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,vite&theme=dark" alt="Frontend"/>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/></a>
+  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/></a>
+  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/></a>
+  <a href="https://redux.js.org/"><img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux"/></a>
+  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/></a>
+  <a href="https://www.framer.com/motion/"><img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer"/></a>
 </p>
 
-### Backend & Database
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="Gear" width="22" /> Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,redis&theme=dark" alt="Backend"/>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/></a>
+  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/></a>
+  <a href="https://bun.sh/"><img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun"/></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/></a>
+  <a href="https://socket.io/"><img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io"/></a>
 </p>
 
-### Tools & Platforms
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Card%20File%20Box.png" alt="Database" width="22" /> Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,vscode,figma&theme=dark" alt="Tools"/>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+  <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/></a>
+  <a href="https://www.prisma.io/"><img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/></a>
+  <a href="https://www.convex.dev/"><img src="https://img.shields.io/badge/Convex-FF6B00?style=for-the-badge&logo=convex&logoColor=white" alt="Convex"/></a>
 </p>
 
-### AI/ML & Cloud
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Robot.png" alt="Robot" width="22" /> AI & ML
 
 <p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,aws,gcp,cloudflare&theme=dark" alt="AI & Cloud"/>
+  <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/></a>
+  <a href="https://www.langchain.com/"><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/></a>
+  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/></a>
+  <a href="https://www.pinecone.io/"><img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone"/></a>
+  <a href="https://huggingface.co/"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
+</p>
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" alt="Toolbox" width="22" /> DevOps & Tools
+
+<p>
+  <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
+  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/></a>
+  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/></a>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/></a>
+  <a href="https://www.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/></a>
 </p>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+<!-- GitHub Stats -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="35" /> GitHub Stats
 
 <div align="center">
-  <a href="https://github.com/VineetPaun?tab=achievements">
-    <img src="https://github-profile-trophy.vercel.app/?username=VineetPaun&theme=algolia&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies"/>
-  </a>
-</div>
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=VineetPaun&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1&text_color=FFFFFF" alt="GitHub Stats"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=VineetPaun&theme=tokyonight&hide_border=true&background=0D1117&stroke=6366F1&ring=6366F1&fire=FF6B6B&currStreakLabel=6366F1" alt="GitHub Streak"/>
-
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VineetPaun&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
+<a href="https://github.com/VineetPaun">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VineetPaun&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=06D6A0&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VineetPaun&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
+</a>
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+<!-- Contribution Graph -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Glowing%20Star.png" alt="Star" width="35" /> Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VineetPaun&bg_color=0D1117&color=6366F1&line=6366F1&point=FFFFFF&area=true&area_color=6366F1&hide_border=true" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VineetPaun&bg_color=0D1117&color=FF6B9D&line=A855F7&point=FFD60A&area=true&area_color=A855F7&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Graph"/>
 </div>
 
 ---
 
-## ✨ Featured Projects
+<!-- Featured Projects -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" alt="Rocket" width="35" /> Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/VineetPaun/docsy">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=docsy&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1" alt="Docsy"/>
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=docsy&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=A855F7" alt="Docsy"/>
 </a>
 <a href="https://github.com/VineetPaun/blinkbuy">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=blinkbuy&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1" alt="BlinkBuy"/>
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=blinkbuy&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=06D6A0" alt="BlinkBuy"/>
 </a>
 
 <a href="https://github.com/VineetPaun/jobkyunahilagrahi">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=jobkyunahilagrahi&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1" alt="Job Kyu Nahi Lagrahi"/>
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=jobkyunahilagrahi&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=FFD60A" alt="Job Kyu Nahi Lagrahi"/>
 </a>
 <a href="https://github.com/VineetPaun/persona-chat">
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=persona-chat&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1" alt="Persona Chat"/>
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=persona-chat&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=A855F7" alt="Persona Chat"/>
 </a>
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- Snake Animation -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="35" /> Watch My Contributions Get Eaten
 
 <div align="center">
   <picture>
@@ -145,45 +192,66 @@ const vineet = {
 
 ---
 
-## 📫 Let's Connect
+<!-- Random Quote -->
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" alt="Bulb" width="35" /> Random Dev Quote
 
 <div align="center">
-  <a href="https://github.com/VineetPaun">
-    <img src="https://img.shields.io/badge/GitHub-VineetPaun-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"/>
-  </a>
-  <a href="https://linkedin.com/in/VineetPaun">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn"/>
-  </a>
-  <a href="https://twitter.com/VineetPaun">
-    <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=0D1117" alt="Twitter"/>
-  </a>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true" alt="Dev Quote"/>
 </div>
 
 ---
 
-<div align="center">
-  
-### 💭 Random Dev Quote
-  
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
+<!-- Connect Section -->
 
-</div>
-
----
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="35" /> Let's Connect!
 
 <div align="center">
   
-### ☕ Support My Work
-  
-<a href="https://www.buymeacoffee.com/VineetPaun">
-  <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
+<a href="https://github.com/VineetPaun">
+  <img src="https://img.shields.io/badge/GitHub-FF6B9D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://linkedin.com/in/VineetPaun">
+  <img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://twitter.com/VineetPaun">
+  <img src="https://img.shields.io/badge/Twitter-06D6A0?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/>
+</a>
+<a href="mailto:vineet@example.com">
+  <img src="https://img.shields.io/badge/Email-FFD60A?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/>
+</a>
+<a href="https://instagram.com/VineetPaun">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 </div>
 
-<!-- Animated Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+<br/>
 
 <div align="center">
-  <sub>⭐ Star my repos if you find them useful! Made with ❤️ by Vineet Paun</sub>
+  
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Food/Hot%20Beverage.png" alt="Coffee" width="22" /> Support My Work
+
+<a href="https://www.buymeacoffee.com/VineetPaun">
+  <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFD60A?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee"/>
+</a>
+<a href="https://github.com/sponsors/VineetPaun">
+  <img src="https://img.shields.io/badge/Sponsor_Me-FF6B9D?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"/>
+</a>
+
+</div>
+
+<br/>
+
+<!-- Animated Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=100&section=footer"/>
+
+<div align="center">
+  
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" alt="Heart" width="22"/>
+  
+  **Thanks for visiting! Let's build something amazing together!**
+  
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Wave" width="22"/>
+  
 </div>

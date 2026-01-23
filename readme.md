@@ -41,6 +41,24 @@
 
 ---
 
+<!-- Experience -->
+<div align="center">
+
+![Experience](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&repeat=false&width=300&lines=%F0%9F%92%BC+Experience)
+
+</div>
+
+```json
+{
+  "company": "Zignuts Technolab",
+  "role": "Software Developer",
+  "period": "January 2026 - Present",
+  "status": "Currently Building Amazing Things 🚀"
+}
+```
+
+---
+
 <!-- Spotify -->
 <a href="https://github.com/kittinan/spotify-github-profile">
   <img align="left" width="150" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31l4wfkl6bdt5f44d4g2uo4fkdry&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false">
@@ -143,6 +161,13 @@
   <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=blinkbuy&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=06D6A0" alt="BlinkBuy"/>
 </a>
 
+<a href="https://github.com/VineetPaun/jobkyunahilagrahi">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=jobkyunahilagrahi&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=FFD60A" alt="Job Kyu Nahi Lagrahi"/>
+</a>
+<a href="https://github.com/VineetPaun/persona-chat">
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=VineetPaun&repo=persona-chat&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B9D&icon_color=A855F7" alt="Persona Chat"/>
+</a>
+
 </div>
 
 ---
@@ -158,18 +183,4 @@
 </picture>
 
 </div>
-
-<!-- ---
-
-<div align="center">
-
-![Connect](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FF6B9D&center=true&vCenter=true&repeat=false&width=300&lines=%F0%9F%A4%9D+Let's+Connect!)
-
-<a href="https://github.com/VineetPaun"><img src="https://img.shields.io/badge/GitHub-FF6B9D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://linkedin.com/in/VineetPaun"><img src="https://img.shields.io/badge/LinkedIn-A855F7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://twitter.com/VineetPaun"><img src="https://img.shields.io/badge/Twitter-06D6A0?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
-<a href="mailto:vineet@example.com"><img src="https://img.shields.io/badge/Email-FFD60A?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
-
-</div> -->
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,12,19,27&height=80&section=footer"/>

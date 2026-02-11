@@ -18,7 +18,7 @@
 
 ### <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> Charged Up & Ready to Code!
 
-I'm **Vineet Paun** — a **Full Stack Developer** who turns caffeine into high-voltage code.
+I'm **Vineet Paun** — a **Full Stack SDE** who turns caffeine into high-voltage code.
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=1000&color=FFD93D&vCenter=true&repeat=true&width=435&lines=%E2%9A%A1+Mass+producing+bugs+then+mass+fixing+them;%F0%9F%94%A5+Mass+producing+bugs+then+mass+fixing+them;%F0%9F%92%BB+Mass+producing+bugs+then+mass+fixing+them)](https://git.io/typing-svg)
 
@@ -200,8 +200,8 @@ I'm **Vineet Paun** — a **Full Stack Developer** who turns caffeine into high-
   <img width="47%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VineetPaun&repo=jobkyunahilagrahi&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FFD93D&icon_color=00D9FF&text_color=888888" alt="Job Kyu Nahi Lagrahi"/>
 </a>
 &nbsp;
-<a href="https://github.com/VineetPaun/persona-chat">
-  <img width="47%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VineetPaun&repo=persona-chat&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=00FF88&text_color=888888" alt="Persona Chat"/>
+<a href="https://github.com/VineetPaun/new-portfolio">
+  <img width="47%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=VineetPaun&repo=new-portfolio&theme=transparent&hide_border=true&bg_color=0D1117&title_color=FF6B6B&icon_color=00FF88&text_color=888888" alt="New Portfolio"/>
 </a>
 
 </div>
